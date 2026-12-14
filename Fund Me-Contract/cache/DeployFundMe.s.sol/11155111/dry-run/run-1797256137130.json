@@ -1,0 +1,8 @@
+{
+  "transactions": [
+    {
+      "rpc": "https://ethereum-sepolia-rpc.publicnode.com"
+    }
+  ],
+  "recovery_generation": "0x54429f7caa7e3c94b878117b77e4c055428d7e4fb3b14951cdcee29ecc0f301e"
+}
